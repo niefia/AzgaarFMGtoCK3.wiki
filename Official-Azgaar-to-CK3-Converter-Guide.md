@@ -12,6 +12,8 @@ First start by selecting the scaling factor. This determines how large your worl
 
 Now select both the json and geojson files that should be in the folder. Then select the output folder, make sure this is the same folder the py files are in, otherwise it will not work. It will then generate the map on a py file it opens before you. If it has done it, it will repeat the scaling factor three times. Your map now exists as a heightmap and a province map on the map data folder. 
 
+Example
+![Example](https://cdn.discordapp.com/attachments/1074411202777714798/1074416137594474597/image.png)
 
 
 **Step 2: Making the Mod and Playing**
