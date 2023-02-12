@@ -10,7 +10,7 @@ Now, after you download the folder, plop the two files you downloaded into the f
 
 First start by selecting the scaling factor. This determines how large your world will be in CK3. Set this to whatever you like. It recognises any value. 100 is a good default value. Once picked, click enter scaling factor. Make sure you click it afterrrrr you enter the number.
 
-Now select both the json and geojson files that should be in the folder. Then select the output folder, make sure this is the same folder the py files are in, otherwise it will not work. It will then generate the map on a py file it opens before you. If it has done it, it will repeat the scaling factor three times. Your map now exists as a heightmap and a province map on the map data folder. 
+Now select both the json and geojson files that should be in the folder. Then select the output folder, make sure this is the same folder the py files are in, otherwise it will not work. It will then generate the map on a py file it opens before you. If it has done it, it will repeat the scaling factor three times. Your map now exists as a heightmap and a province map on the map data folder. If the background of the Provinces map is transparent, it must be filled with one of the colours from the edge.
 
 **Example**
 
