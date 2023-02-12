@@ -1,4 +1,4 @@
-**Step 1: Converting**
+# **Step 1: Converting**
 
 You must have Crusader Kings III for this to work! Make sure you have reverted to CK3 version 1.3.1! It will not work otherwise. This guide will go over how to convert, run and package an Azgaar world to Crusader Kings III seamlessly. You also need Python, PIP and Java installed. PIL, OpenPyxl and Pandas are required Python modules that are needed for it to work.
 
@@ -12,7 +12,9 @@ First start by selecting the scaling factor. This determines how large your worl
 
 Now select both the json and geojson files that should be in the folder. Then select the output folder, make sure this is the same folder the py files are in, otherwise it will not work. It will then generate the map on a py file it opens before you. If it has done it, it will repeat the scaling factor three times. Your map now exists as a heightmap and a province map on the map data folder. 
 
-Example
+**Example**
+
+
 ![Example](https://cdn.discordapp.com/attachments/1074411202777714798/1074416137594474597/image.png)
 
 
