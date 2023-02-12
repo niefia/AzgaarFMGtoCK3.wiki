@@ -31,11 +31,11 @@ https://forum.paradoxplaza.com/forum/threads/resource-almost-blank-map-or-a-tota
 
 Extract the following folders in the mod into your mod folder:
 
-localization
-history
-gfx
-content_source
-common
+`localization`
+`history`
+`gfx`
+`content_source`
+`common`
 
 
 Take the heightmap.png and provinces.png generated and replace the total sandbox conversion ones in your mod's new map_data folder.
