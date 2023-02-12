@@ -18,7 +18,7 @@ Now select both the json and geojson files that should be in the folder. Then se
 ![Example](https://cdn.discordapp.com/attachments/1074411202777714798/1074416137594474597/image.png)
 
 
-**Step 2: Making the Mod and Playing**
+# **Step 2: Making the Mod and Playing**
 
 Now, you have created some of the tools necessary for conversion and making the mod. Open up Crusader Kings III (1.3.1 version), go to "all linstalled mods", "upload mod" and Create a new mod. Name the mod whatever you want. Make the version 1.3.1. Name the directory of the mod in the CK3 mods folder. It should automatically create the mod folder. Give it whatever tags you like. 
 
