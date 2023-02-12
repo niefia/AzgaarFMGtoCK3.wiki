@@ -42,6 +42,11 @@ Take the heightmap.png and provinces.png generated and replace the total sandbox
 
 Open CK3 in map editor mode (enable your mod) and make sure to repack it in order to actually make the heightmap work.
 
+
+![](https://cdn.discordapp.com/attachments/1074411202777714798/1074450657383297157/image.png)
+
+
+
 Then go into the CK3 Tools folder and open config.properties. Change the statement "removeVanilla=true" to "removeVanilla=false". Make sure the mod directory in the file and the install directory match your own. Keep the double slashes.
 
 Then, run the "MapFiller.bat" file. Your map has successfully been imported and converted into CK3 from Azgaar! Well done! Now open CK3 and check your mod's map. You should see that provinces are states. Choose a character and press Play.
