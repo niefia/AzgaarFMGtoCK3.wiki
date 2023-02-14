@@ -2,11 +2,11 @@
 
 You must have Crusader Kings III for this to work! Make sure you have reverted to CK3 version 1.3.1! It will not work otherwise. This guide will go over how to convert, run and package an Azgaar world to Crusader Kings III seamlessly. You also need Python, PIP and Java installed. PIL, OpenPyxl and Pandas are required Python modules that are needed for it to work.
 
-Firstly, go to https://azgaar.github.io/Fantasy-Map-Generator/ and pick a world of your choosing. This world will be the one that will be running in CK3 and you will play. In the Layers tab of the visible menu, go to the Export button and click it. Once you have done this. Under "export to GeoJSON", click 'cells'. It will download the GeoJSON of the cells parameters.
+Firstly, go to https://azgaar.github.io/Fantasy-Map-Generator/ and pick a world of your choosing. This world will be the one that will be running in CK3 and you will play. In the Layers tab of the visible menu, go to the Export button and click it. Once you have done this. Under "export to GeoJSON", click 'cells' and 'rivers'. It will download the GeoJSON of the cells parameters and river parameters.
 
 Also click "full" under Export to JSON. Now that you have these files, download the latest version of the converter on GitHub as a ZIP. https://github.com/niefia/AzgaarFMGtoCK3
 
-Now, after you download the folder, plop the two files you downloaded into the folder where all the py files are situated. Then make two folders called "terrain" and "map_files" EXACTLY NAMED. Now, double-click "runprogram.py." When it opens, it will ask you four things, enter the scaling factor, select the geojson file, select the json file, and select the output folder.
+Now, after you download the folder, plop the two files you downloaded into the folder where all the py files are situated. Then make two folders called "terrain" and "map_files" EXACTLY NAMED. Now, double-click "runprogram.py." When it opens, it will ask you four things, enter the scaling factor, select the geojson files, select the json file, and select the output folder.
 
 First start by selecting the scaling factor. This determines how large your world will be in CK3. Set this to whatever you like. It recognises any value. 100 is a good default value. Once picked, click enter scaling factor. Make sure you click it afterrrrr you enter the number.
 
