@@ -39,6 +39,7 @@ Extract the following folders in the mod into your mod folder:
 
 
 Take the heightmap.png and provinces.png generated and replace the total sandbox conversion ones in your mod's new map_data folder.
+Do NOT copy the Rivers.png file as this feature will crash you game currently
 
 Open CK3 in map editor mode (enable your mod) and make sure to repack it in order to actually make the heightmap work.
 
