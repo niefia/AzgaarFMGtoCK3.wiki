@@ -53,4 +53,9 @@ Open CK3 in map editor mode with -mapeditor in launch options (enable your mod) 
 
 ![](https://cdn.discordapp.com/attachments/1074411202777714798/1074450657383297157/image.png)
 
-The Map editor mode also has an auto nudge feature which is used for generating map object data (Cities,Castles,Troops appearing on Map) the map object data when generated will be in the Documents/Paradox Interactive/Crusader Kings 3/generated folder and must be placed in (MOD FOLDER)/gfx/map_object_data
+The Map editor mode also has an auto nudge feature which is used for generating map object data (Cities,Castles,Troops appearing on Map) the map object data when generated will be in the **Documents/Paradox Interactive/Crusader Kings 3/generated** folder and must be placed in **(MOD FOLDER)/gfx/map_object_data**
+
+To get terrain texture data in the game, you must take the files from \terrain\ in generator output and use these to overwrite the associated biome file in **(MOD FOLDER)\gfx\map\terrain**
+
+![](https://cdn.discordapp.com/attachments/1074438094813671464/1076254440820056145/image.png)
+
