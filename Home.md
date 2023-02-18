@@ -1,7 +1,7 @@
 **Welcome to the AzgaarFMGtoCK3 wiki!**
 
 
-This project is a tool to convert maps from Azgaar's Fantasy Map generator into the game Crusader Kings 3
+This project is a tool to convert maps from [Azgaar's Fantasy Map](https://azgaar.github.io/Fantasy-Map-Generator/) generator into the game [Crusader Kings 3](https://www.paradoxinteractive.com/games/crusader-kings-iii/about)
 
 
 
