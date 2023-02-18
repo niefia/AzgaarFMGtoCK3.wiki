@@ -47,6 +47,7 @@ Then, run the "MapFiller.bat" file. Your map has successfully been imported and 
 
 
 # **Step 3: Map Editor**
+[CK3 Map Modding Wiki](https://ck3.paradoxwikis.com/Map_modding) is a useful resource for this step
 
 Open CK3 in map editor mode with -mapeditor in launch options (enable your mod) and make sure to repack it in order to actually make the heightmap work.
 
