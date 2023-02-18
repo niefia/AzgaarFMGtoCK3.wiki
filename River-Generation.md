@@ -1,0 +1,1 @@
+River Generation does take the data from Azgaar however heavy processing will be required to get into the pixel-perfect format required by CK3's river system
