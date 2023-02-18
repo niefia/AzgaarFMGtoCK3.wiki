@@ -18,7 +18,7 @@ Now select both the json and geojson files that should be in the folder. Then se
 ![Example](https://cdn.discordapp.com/attachments/1074411202777714798/1074416137594474597/image.png)
 
 
-# **Step 2: Making the Mod and Playing**
+# **Step 2: Making the Mod and Map Filler**
 
 Now, you have created some of the tools necessary for conversion and making the mod. Open up Crusader Kings III (1.3.1 version), go to "all linstalled mods", "upload mod" and Create a new mod. Name the mod whatever you want. Make the version 1.3.1. Name the directory of the mod in the CK3 mods folder. It should automatically create the mod folder. Give it whatever tags you like. 
 
@@ -41,16 +41,15 @@ Extract the following folders in the mod into your mod folder:
 Take the heightmap.png and provinces.png generated and replace the total sandbox conversion ones in your mod's new map_data folder.
 Do NOT copy the Rivers.png file as this feature will crash you game currently
 
-Open CK3 in map editor mode (enable your mod) and make sure to repack it in order to actually make the heightmap work.
-
-
-![](https://cdn.discordapp.com/attachments/1074411202777714798/1074450657383297157/image.png)
-
-
-
 Then go into the CK3 Tools folder and open config.properties. Change the statement "removeVanilla=true" to "removeVanilla=false". Make sure the mod directory in the file and the install directory match your own. Keep the double slashes.
 
 Then, run the "MapFiller.bat" file. Your map has successfully been imported and converted into CK3 from Azgaar! Well done! Now open CK3 and check your mod's map. You should see that provinces are states. Choose a character and press Play.
 
 
+# **Step 3: Map Editor**
+
+Open CK3 in map editor mode (enable your mod) and make sure to repack it in order to actually make the heightmap work.
+
+
+![](https://cdn.discordapp.com/attachments/1074411202777714798/1074450657383297157/image.png)
 
