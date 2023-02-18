@@ -55,14 +55,6 @@ Open CK3 in map editor mode with -mapeditor in launch options (enable your mod) 
 
 The Map editor mode also has an auto nudge feature which is used for generating map object data (Cities,Castles,Troops appearing on Map) the map object data when generated will be in the **Documents/Paradox Interactive/Crusader Kings 3/generated** folder and must be placed in **(MOD FOLDER)/gfx/map_object_data**
 
-To get terrain texture data in the game, you must take the files from **\terrain\** in generator output and use these to overwrite the associated biome file in **(MOD FOLDER)\gfx\map\terrain**, these files function as masks to indicate where to place the associated texture on the map
+To get terrain texture data in the game, you must take the files from **\terrain** in generator output and use these to overwrite the associated biome file in **(MOD FOLDER)\gfx\map\terrain**, these files function as masks to indicate where to place the associated texture on the map
 
 ![](https://cdn.discordapp.com/attachments/1074438094813671464/1076254440820056145/image.png)
-
-# **Heightmap Erosion Tool**
-
-This feature is undergoing work currently so guide may be outdated.
-The Heightmap Erosion tool applies Hydraulic Erosion to the Heightmap data, this is performed on a scaled down version of the Image (cropped 1024x1024)
-as the simulation cannot run on larger images
-The Tile number is currently not functional but will allow the simulation to be performed on tiles of the full image, which runs much faster than the full size
-
