@@ -59,5 +59,10 @@ To get terrain texture data in the game, you must take the files from **\terrain
 
 ![](https://cdn.discordapp.com/attachments/1074438094813671464/1076254440820056145/image.png)
 
-# **Step 4: Heightmap Erosion Tool**
+# **Heightmap Erosion Tool**
+
+This feature is undergoing work currently so guide may be outdated.
+The Heightmap Erosion tool applies Hydraulic Erosion to the Heightmap data, this is performed on a scaled down version of the Image (cropped 1024x1024)
+as the simulation cannot run on larger images
+The Tile number is currently not functional but will allow the simulation to be performed on tiles of the full image, which runs much faster than the full size
 
