@@ -21,7 +21,8 @@ Now, after you download the folder, plop the two files you downloaded into the f
 
 First start by selecting the scaling factor. This determines how large your world will be in CK3. Set this to whatever you like. Values between 30-100 are usually ideal depending on the map size and parameters.
 
-Now select both the json and geojson files that should be in the folder. Then select the output folder, make sure this is the same folder the py files are in, otherwise it will not work. It will then generate the map on a py file it opens before you. If it has done it, it will repeat the scaling factor three times. Your map now exists as a heightmap and a province map on the map data folder.
+Now select both the json and geojson files that should be in the folder. Then select the output folder, make sure this is the same folder the py files are in, otherwise it will not work. Once you've checked all these are correct click the Generate Maps button and the program will run. Once complete your map now exists as a heightmap and a province map on the **map_data** folder, biomes in the **gfx/map/terrain folder**, Religions in **common/religion** folder.
+The Province Mapping is stored in **provinceDef.xlsx**
 
 **Example**
 
