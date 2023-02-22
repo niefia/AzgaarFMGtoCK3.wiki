@@ -6,11 +6,11 @@ Firstly, go to https://azgaar.github.io/Fantasy-Map-Generator/ and pick a world 
 
 Also click "full" under Export to JSON. Now that you have these files, download the latest version of the converter on GitHub as a ZIP. https://github.com/niefia/AzgaarFMGtoCK3
 
-Now, after you download the folder, plop the two files you downloaded into the folder where all the py files are situated. Then make two folders called "terrain" and "map_files" EXACTLY NAMED. Now, double-click "runprogram.py." When it opens, it will ask you four things, enter the scaling factor, select the geojson files, select the json file, and select the output folder.
+Now, after you download the folder, plop the two files you downloaded into the folder where all the py files are situated. Now, double-click "runprogram.py." When it opens, it will ask you four things, enter the scaling factor, select the geojson files, select the json file, and select the output folder. You will also need to select the [Province Generation system](https://github.com/niefia/AzgaarFMGtoCK3/wiki/Province-Generation)- BFS is recommended
 
-First start by selecting the scaling factor. This determines how large your world will be in CK3. Set this to whatever you like. It recognises any value. 100 is a good default value. Once picked, click enter scaling factor. Make sure you click it after you enter the number.
+First start by selecting the scaling factor. This determines how large your world will be in CK3. Set this to whatever you like. Values between 30-100 are usually ideal depending on the map size and parameters.
 
-Now select both the json and geojson files that should be in the folder. Then select the output folder, make sure this is the same folder the py files are in, otherwise it will not work. It will then generate the map on a py file it opens before you. If it has done it, it will repeat the scaling factor three times. Your map now exists as a heightmap and a province map on the map data folder. If the background of the Provinces map is transparent, it must be filled with one of the colours from the edge.
+Now select both the json and geojson files that should be in the folder. Then select the output folder, make sure this is the same folder the py files are in, otherwise it will not work. It will then generate the map on a py file it opens before you. If it has done it, it will repeat the scaling factor three times. Your map now exists as a heightmap and a province map on the map data folder.
 
 **Example**
 
