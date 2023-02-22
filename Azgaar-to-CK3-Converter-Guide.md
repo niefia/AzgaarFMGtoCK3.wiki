@@ -7,7 +7,9 @@ _Note: This converter is still very early in development so do not proceed if yo
 # **Step 1: Converting**
 
 You must have Crusader Kings III for this to work! Make sure you have reverted to CK3 version 1.3.1! It will not work otherwise.
-The reason for reverting to 1.3.1 is due to the Map Filler tool being outdated. This is being replaced eventually but is a large undertaking, so is currently not the focus as getting all the feature working is more important than keeping the app updated currently. Once everything is working the converter will be updated to the version at time of release.
+The reason for reverting to 1.3.1 is due to the Map Filler tool being outdated. 
+
+This is being replaced eventually but is a large undertaking, so is currently not the focus as getting all the feature working is more important than keeping the app updated currently. Once everything is working the converter will be updated to the version at time of release.
 
 
  This guide will go over how to convert, run and package an Azgaar world to Crusader Kings III seamlessly. You also need Python, PIP and Java installed. The Python environment is available in poetry.lock
@@ -21,7 +23,9 @@ Now, after you download the folder, plop the two files you downloaded into the f
 
 First start by selecting the scaling factor. This determines how large your world will be in CK3. Set this to whatever you like. Values between 30-100 are usually ideal depending on the map size and parameters.
 
-Now select both the json and geojson files that should be in the folder. Then select the output folder, make sure this is the same folder the py files are in, otherwise it will not work. Once you've checked all these are correct click the Generate Maps button and the program will run, this make take some time. Once complete your map now exists as a heightmap and a province map on the **map_data** folder, biomes in the **gfx/map/terrain folder**, Religions in **common/religion** folder.
+Now select both the json and geojson files that should be in the folder. Then select the output folder, make sure this is the same folder the py files are in, otherwise it will not work. Once you've checked all these are correct click the Generate Maps button and the program will run, this make take some time.
+
+ Once complete your map now exists as a heightmap and a province map on the **map_data** folder, biomes in the **gfx/map/terrain folder**, Religions in **common/religion** folder.
 The Province Mapping is stored in **provinceDef.xlsx**
 
 **Example**
