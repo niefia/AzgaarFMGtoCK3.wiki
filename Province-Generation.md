@@ -13,3 +13,6 @@ Original Conversion method, converts every single Azgaar cell into a unique Baro
 Usually generates too many baronies for CK3 but may work for certain scenarios and small point number (<5k) maps
 Names are also not inherited from Azgaars and just chosen from one of the Azgaars namebases, so not based upon culture of the cell.
 
+## Province
+
+Directly Map to Provinces, not yet implemented but map be useful in future for CK2 export
