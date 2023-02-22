@@ -1,6 +1,10 @@
 # **Step 1: Converting**
 
-You must have Crusader Kings III for this to work! Make sure you have reverted to CK3 version 1.3.1! It will not work otherwise. This guide will go over how to convert, run and package an Azgaar world to Crusader Kings III seamlessly. You also need Python, PIP and Java installed. PIL, OpenPyxl and Pandas are required Python modules that are needed for it to work.
+You must have Crusader Kings III for this to work! Make sure you have reverted to CK3 version 1.3.1! It will not work otherwise.
+The reason for reverting to 1.3.1 is due to the Map Filler tool being outdated. This is being replaced eventually but is a large undertaking.
+
+
+ This guide will go over how to convert, run and package an Azgaar world to Crusader Kings III seamlessly. You also need Python, PIP and Java installed. PIL, OpenPyxl and Pandas are required Python modules that are needed for it to work.
 
 Firstly, go to https://azgaar.github.io/Fantasy-Map-Generator/ and pick a world of your choosing. This world will be the one that will be running in CK3 and you will play. In the Layers tab of the visible menu, go to the Export button and click it. Once you have done this. Under "export to GeoJSON", click 'cells' and 'rivers'. It will download the GeoJSON of the cells parameters and river parameters.
 
