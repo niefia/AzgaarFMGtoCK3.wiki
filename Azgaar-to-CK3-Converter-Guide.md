@@ -2,8 +2,11 @@ _Note: This converter is still very early in development so do not proceed if yo
 # Prerequisites
 * [Crusader Kings III](https://www.paradoxinteractive.com/games/crusader-kings-iii/about)
 * [Python 3.8-3.11](https://www.python.org/downloads/)
-Dev Environment Setup
-All development is recommended to use a virtualenv of some kind.
+* [Java](https://www.java.com/en/download/manual.jsp)
+
+
+_Dev Environment Setup_
+_All development is recommended to use a virtualenv of some kind._
 
 ### Windows
 Before installing packages, recommended setup is to install [Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/windows.html).
