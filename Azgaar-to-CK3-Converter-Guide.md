@@ -92,14 +92,15 @@ Then, run the "MapFiller.bat" file. Your map has successfully been imported and 
 # **Step 3: Map Editor**
 [CK3 Map Modding Wiki](https://ck3.paradoxwikis.com/Map_modding) is a useful resource for this step
 
+### Repacking
 Open CK3 in map editor mode with -mapeditor in launch options (enable your mod). It is normal to see a blank map at this stage, so the next step is to
 repack it in order to actually make the heightmap work.
 
 
 ![](https://cdn.discordapp.com/attachments/1074411202777714798/1074450657383297157/image.png)
-
+### Auto-nudging
 The Map editor mode also has an auto nudge feature which is used for generating map object data (Cities,Castles,Troops appearing on Map) the map object data when generated will be in the **Documents/Paradox Interactive/Crusader Kings 3/generated** folder and must be placed in **(MOD FOLDER)/gfx/map_object_data**
-
+### Biome Terrain textures
 To get terrain texture data in the game, you must take the files from **(OUTPUT)\gfx\map\terrain** in generator output and use these to overwrite the associated biome file in **(MOD FOLDER)\gfx\map\terrain**, these files function as masks to indicate where to place the associated texture on the map
 
 ![](https://cdn.discordapp.com/attachments/1074438094813671464/1076254440820056145/image.png)
