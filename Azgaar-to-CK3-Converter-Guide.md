@@ -72,9 +72,7 @@ https://forum.paradoxplaza.com/forum/threads/resource-almost-blank-map-or-a-tota
 Extract the following folders in the mod into your mod folder:
 
 `localization`
-`history`
 `gfx`
-`content_source`
 `common`
 
 ### Generator Output 
