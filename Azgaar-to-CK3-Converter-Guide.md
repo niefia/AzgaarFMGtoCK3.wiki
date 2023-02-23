@@ -1,9 +1,11 @@
 _Note: This converter is still very early in development so do not proceed if you want a complete experience_
 # Prerequisites
+
 * [Crusader Kings III](https://www.paradoxinteractive.com/games/crusader-kings-iii/about)
 * [Python 3.8-3.11](https://www.python.org/downloads/)
 * [Java](https://www.java.com/en/download/manual.jsp)
 
+_Ignore the rest of this section if using the Build version_
 
 _Dev Environment Setup_
 _All development is recommended to use a virtualenv of some kind._
