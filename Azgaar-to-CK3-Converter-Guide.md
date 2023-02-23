@@ -99,7 +99,7 @@ repack it in order to actually make the heightmap work.
 
 ![](https://cdn.discordapp.com/attachments/1074411202777714798/1074450657383297157/image.png)
 ### Auto-nudging
-The Map editor mode also has an auto nudge feature which is used for generating map object data (Cities,Castles,Troops appearing on Map) the map object data when generated will be in the **Documents/Paradox Interactive/Crusader Kings 3/generated** folder and must be placed in **(MOD FOLDER)/gfx/map_object_data**
+The Map editor mode also has an [auto nudge](https://ck3.paradoxwikis.com/Map_modding#Auto_nudge) toolwhich is used for generating map object data (Cities, Castles, Troops appearing on Map) the map object data when generated will be in the **Documents/Paradox Interactive/Crusader Kings 3/generated** folder and must be placed in **(MOD FOLDER)/gfx/map_object_data**
 ### Biome Terrain textures
 To get terrain texture data in the game, you must take the files from **(OUTPUT)\gfx\map\terrain** in generator output and use these to overwrite the associated biome file in **(MOD FOLDER)\gfx\map\terrain**, these files function as masks to indicate where to place the associated texture on the map
 
