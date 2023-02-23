@@ -71,9 +71,9 @@ https://forum.paradoxplaza.com/forum/threads/resource-almost-blank-map-or-a-tota
 
 Extract the following folders in the mod into your mod folder:
 
-`localization`
-`gfx`
 `common`
+`map_data`
+`gfx`
 
 ### Generator Output 
 
