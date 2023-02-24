@@ -86,7 +86,7 @@ Then in your mod folder, make a folder called "**_mapFiller**". Take the** provi
 
 Then go into the CK3 Tools folder and open config.properties. Change the statement "removeVanilla=true" to "removeVanilla=false". Make sure the mod directory in the file and the install directory match your own. Keep the double slashes.
 
-Then, run the "MapFiller.bat" file. Your map has successfully been imported and converted into CK3 from Azgaar! Well done! Now open CK3 and check your mod's map. You should see that provinces are states. Choose a character and press Play.
+Then, run the "MapFiller.bat" file. Your map has successfully been imported and converted into CK3 from Azgaar! Well done! Now open CK3 and check your mod's map. You should see that provinces are states. The next step is to repack the heightmap so that it shows up in game.
 
 
 # **Step 3: Map Editor**
