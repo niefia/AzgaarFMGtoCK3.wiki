@@ -14,7 +14,7 @@ The reason for reverting to 1.3.1 is due to the Map Filler tool being outdated.
 This is being replaced eventually but is a large undertaking, so is currently not the focus as getting all the feature working is more important than keeping the app updated currently. Once everything is working the converter will be updated to the version at time of release.
 
 
- This guide will go over how to convert, run and package an Azgaar world to Crusader Kings III seamlessly. You also need Python, PIP and Java installed. The Python environment is available in poetry.lock
+ This guide will go over how to convert, run and package an Azgaar world to Crusader Kings III mod.
 
 ### Azgaar Map Export
 
@@ -80,8 +80,8 @@ Then, run the "MapFiller.bat" file. Your map has successfully been imported and 
 Open CK3 in map editor mode with -mapeditor in launch options (enable your mod). It is normal to see a blank map at this stage, so the next step is to
 repack it in order to actually make the heightmap work.
 
+![repack](https://user-images.githubusercontent.com/99533148/221377695-2492c964-e1cf-441c-aeda-1fa1557144a6.png)
 
-![](https://cdn.discordapp.com/attachments/1074411202777714798/1074450657383297157/image.png)
 ### Auto-nudging
 The Map editor mode also has an [auto nudge](https://ck3.paradoxwikis.com/Map_modding#Auto_nudge) tool which is used for generating map object data (Cities, Castles, Troops appearing on Map) the map object data when generated will be in the **Documents/Paradox Interactive/Crusader Kings 3/generated** folder and must be placed in **(MOD FOLDER)/gfx/map_object_data**
 ### Biome Terrain textures
