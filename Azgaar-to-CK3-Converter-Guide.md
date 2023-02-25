@@ -42,7 +42,7 @@ The Province Mapping is stored in **_mapFiller/provinceDef.xlsx**, this will nee
 
 ![example output folder](https://user-images.githubusercontent.com/99533148/221377623-f04a0139-37e8-4b71-9c4c-88973820c27a.png)
 
-# **Step 2: Making the Mod and Map Filler**
+# **Step 2: Map Filler**
 
 ### Downloads
 
