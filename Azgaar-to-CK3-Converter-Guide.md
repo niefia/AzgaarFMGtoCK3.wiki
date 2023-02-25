@@ -2,26 +2,7 @@ _Note: This converter is still very early in development so do not proceed if yo
 # Prerequisites
 
 * [Crusader Kings III](https://www.paradoxinteractive.com/games/crusader-kings-iii/about)
-* [Python 3.8-3.11](https://www.python.org/downloads/)
-* [Java](https://www.java.com/en/download/manual.jsp)
-
-_Ignore the rest of this section if using the Build version_
-
-_Dev Environment Setup_
-_All development is recommended to use a virtualenv of some kind._
-
-### Windows
-Before installing packages, recommended setup is to install [Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/windows.html).
-
-Install packages by runnng conda install -r requirements.txt.
-
-In addition, we have a Poetry file in project.toml that can be used. This [SO post](https://stackoverflow.com/questions/70851048/does-it-make-sense-to-use-conda-poetry) describes how to manage.
-
-### Linux
-First install Poetry package manager. [Install here](https://python-poetry.org/docs/)
-
-Then run poetry install.
-
+* [Java](https://www.java.com/en/download/manual.jsp) for Map Filler Tool
 
 # **Step 1: Converting**
 
@@ -43,20 +24,23 @@ Also click "full" under Export to JSON. Now that you have these files, download 
 
 ### Program Setup
 
-Now, after you download the folder, plop the two files you downloaded into the folder where all the py files are situated. Now, double-click "runprogram.py." When it opens, it will ask you four things, enter the scaling factor, select the geojson files, select the json file, and select the output folder. You will also need to select the [Province Generation system](https://github.com/niefia/AzgaarFMGtoCK3/wiki/Province-Generation)- BFS is recommended
+When the program opens you need to input the following info 
+
+* Scaling Factor: a number by which the scale of your map is determined
+* CK3 Mod Directory: This will usually be C:\Users\USERNAME\Documents\Paradox Interactive\Crusader Kings III\mod
+* Mod Name: Name of your mod
 
 First start by selecting the scaling factor. This determines how large your world will be in CK3. Set this to whatever you like. Values between 30-100 are usually ideal depending on the map size and parameters.
 
-Now select both the json and geojson files that should be in the folder. Then select the output folder, make sure this is the same folder the py files are in, otherwise it will not work. Once you've checked all these are correct click the Generate Maps button and the program will run, this make take some time.
+At this stage make sure your Azgaar Json, and Azgaar Cells Geojson are in the C:\Users\USERNAME\Documents\Paradox Interactive\Crusader Kings III\mod
+folder, with them being renamed to **input.json** and **input.geojson** respectively
 
  Once complete your map now exists as a heightmap and a province map on the **map_data** folder, biomes in the **gfx/map/terrain folder**, Religions in **common/religion** folder.
-The Province Mapping is stored in **provinceDef.xlsx**
+The Province Mapping is stored in **_mapFiller/provinceDef.xlsx**, this will need to be modified in the next step and saved as a .xls file for the Map Filler tool to run.
 
 **Example**
 
-
-![Example](https://cdn.discordapp.com/attachments/1074411202777714798/1074416137594474597/image.png)
-
+![example output folder](https://user-images.githubusercontent.com/99533148/221377623-f04a0139-37e8-4b71-9c4c-88973820c27a.png)
 
 # **Step 2: Making the Mod and Map Filler**
 
