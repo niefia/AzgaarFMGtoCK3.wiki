@@ -36,6 +36,9 @@ At this stage make sure your Azgaar Json, and Azgaar Cells Geojson are in the C:
 folder, with them being renamed to **input.json** and **input.geojson** respectively.
  **tcs.zip** must also be placed in this directory
 
+![example mod folder](https://user-images.githubusercontent.com/99533148/221406405-c5330eff-74d1-4da8-afeb-33a69424f2c0.png)
+
+
  Once complete your map now exists as a heightmap and a province map on the **map_data** folder, biomes in the **gfx/map/terrain folder**, Religions in **common/religion** folder.
 The Province Mapping is stored in **_mapFiller/provinceDef.xlsx**, this will need to be modified in the next step and saved as a .xls file for the Map Filler tool to run.
 
