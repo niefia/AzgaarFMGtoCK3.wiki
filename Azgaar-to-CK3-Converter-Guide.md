@@ -60,7 +60,7 @@ Download the latest "CK3 Tools ZIP" from this website. https://forum.paradoxplaz
 
 Extract the download CK3 Tools into any folder to run it from
 
-Then go into the CK3 Tools folder and open config.properties. Change the statement "removeVanilla=true" to "removeVanilla=false". Make sure the mod directory in the file and the install directory match your own. **Keep the double slashes**.
+Then go into the CK3 Tools folder and open config.properties with any text editor. Change the statement "removeVanilla=true" to "removeVanilla=false". Make sure the mod directory in the file and the install directory match your own. **Keep the double slashes**.
 
 Then, run the "mapfiller.bat" file. If you have no errors and the window prints a list of data that looks like your provinceDef.xls then your map has successfully been imported and converted into CK3 from Azgaar! Well done!
 
