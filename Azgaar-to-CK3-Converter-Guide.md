@@ -23,6 +23,7 @@ Firstly, go to https://azgaar.github.io/Fantasy-Map-Generator/ and pick a world 
 Also click "full" under Export to JSON. Now that you have these files, download the latest version of the converter on GitHub as a ZIP. https://github.com/niefia/AzgaarFMGtoCK3
 
 ### Program Setup
+Download the [latest version of the Converter](https://github.com/niefia/AzgaarFMGtoCK3/releases) into any directory, and run. Windows may come up with a warning since the .exe is not signed this can be ignored
 
 When the program opens you need to input the following info 
 
