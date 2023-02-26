@@ -13,6 +13,8 @@ The reason for reverting to 1.3.1 is due to the Map Filler tool being outdated.
 
 This is being replaced eventually but is a large undertaking, so is currently not the focus as getting all the feature working is more important than keeping the app updated currently. Once everything is working the converter will be updated to the version at time of release.
 
+To revert to 1.3.1 go into Steam>CK3>Properties>Betas and select `1.3.1 - Old Version 1.3.1 (Corvus)`
+
 
  This guide will go over how to convert, run and package an Azgaar world to Crusader Kings III mod.
 
