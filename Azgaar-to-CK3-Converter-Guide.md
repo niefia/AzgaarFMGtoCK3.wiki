@@ -55,8 +55,9 @@ folder, with them being renamed to **input.json** and **input.geojson** respecti
 The Province Mapping is stored in **_mapFiller/provinceDef.xlsx**
 
 **Example**
+![ouputfolder](https://user-images.githubusercontent.com/99533148/221426200-2f1efe17-c33d-4147-9f03-1ab85af14c7f.png)
 
-![example output folder](https://user-images.githubusercontent.com/99533148/221377623-f04a0139-37e8-4b71-9c4c-88973820c27a.png)
+
 
 ### Generator Output 
 
