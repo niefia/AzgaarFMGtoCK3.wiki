@@ -71,8 +71,7 @@ Now open CK3 launcher, and add the mod to a new playset, and launch. Check your 
 [CK3 Map Modding Wiki](https://ck3.paradoxwikis.com/Map_modding) is a useful resource for this step
 
 ### Repacking
-Open CK3 in map editor mode with -mapeditor in launch options (enable your mod). It is normal to see a blank map at this stage, so the next step is to
-repack it in order to actually make the heightmap work.
+Open CK3 in map editor mode with -mapeditor in [launch options](https://ck3.paradoxwikis.com/Map_modding#Getting_Started) (enable your mod). It is normal to see a blank map at this stage, so the next step is to [Repack](https://ck3.paradoxwikis.com/Map_modding#Repacking) it in order to actually make the heightmap work.
 
 ![repack](https://user-images.githubusercontent.com/99533148/221377695-2492c964-e1cf-441c-aeda-1fa1557144a6.png)
 
