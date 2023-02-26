@@ -18,7 +18,7 @@ This is being replaced eventually but is a large undertaking, so is currently no
 
 ### Azgaar Map Export
 
-Firstly, go to https://azgaar.github.io/Fantasy-Map-Generator/ and pick a world of your choosing. This world will be the one that will be running in CK3 and you will play. In the Layers tab of the visible menu, go to the Export button and click it. Once you have done this. Under "export to GeoJSON", click 'cells' and 'rivers'. It will download the GeoJSON of the cells parameters and river parameters.
+Firstly, go to https://azgaar.github.io/Fantasy-Map-Generator/ and pick a world of your choosing. This world will be the one that will be running in CK3 and you will play. In the Layers tab of the visible menu, go to the Export button and click it. Once you have done this. Under "export to GeoJSON", click 'cells'. It will download the GeoJSON of the cells parameters
 
 Also click "full" under Export to JSON. Now that you have these files, download the latest version of the converter on GitHub as a ZIP. https://github.com/niefia/AzgaarFMGtoCK3
 
