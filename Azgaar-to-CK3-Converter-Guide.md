@@ -6,16 +6,6 @@ _Note: This converter is still very early in development so do not proceed if yo
 
 # **Step 1: Converting**
 
-### Version
-
-You must have Crusader Kings III for this to work! Make sure you have reverted to CK3 version 1.3.1! It will not work otherwise.
-The reason for reverting to 1.3.1 is due to the Map Filler tool being outdated. 
-
-This is being replaced eventually but is a large undertaking, so is currently not the focus as getting all the feature working is more important than keeping the app updated currently. Once everything is working the converter will be updated to the version at time of release.
-
-To revert to 1.3.1 go into Steam>CK3>Properties>Betas and select `1.3.1 - Old Version 1.3.1 (Corvus)`
-
-
  This guide will go over how to convert, run and package an Azgaar world to Crusader Kings III mod.
 
 ### Azgaar Map Export
@@ -24,7 +14,7 @@ Firstly, go to https://azgaar.github.io/Fantasy-Map-Generator/ and pick a world 
 
 Also click "full" under Export to JSON. Now that you have these files, download the latest version of the converter on GitHub as a ZIP. https://github.com/niefia/AzgaarFMGtoCK3
 
-### CK3 Tools 
+### CK3 Tools/Map Filler 
 
 Download the latest "CK3 Tools ZIP" from this website. https://forum.paradoxplaza.com/forum/threads/tool-map-filler-for-ck3.1425283/
 
