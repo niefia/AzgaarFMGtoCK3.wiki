@@ -36,6 +36,9 @@ First start by selecting the scaling factor. This determines how large your worl
 
 At this stage make sure your Azgaar Json, and Azgaar Cells Geojson are in the C:\Users\USERNAME\Documents\Paradox Interactive\Crusader Kings III\mod
 folder, with them being renamed to **input.json** and **input.geojson** respectively.
+
+**_Note: Don't place the files inside a subfolder, the tool will create a subfolder for you. Just place them in the mod folder_**
+
  **tcs.zip** must also be placed in this directory
 
 ![example mod folder](https://user-images.githubusercontent.com/99533148/221406405-c5330eff-74d1-4da8-afeb-33a69424f2c0.png)
