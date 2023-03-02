@@ -25,7 +25,8 @@ Download the [latest version of the Converter](https://github.com/niefia/AzgaarF
 
 When the program opens you need to input the following info 
 
-* Scaling Factor: a number by which the scale of your map is determined
+* Scaling Method: Auto or Manual Scaling chosen with 1 or 2
+* Scaling Factor(Manual Scaling only): a number by which the scale of your map is determined
 * CK3 Mod Directory: This will usually be C:\Users\USERNAME\Documents\Paradox Interactive\Crusader Kings III\mod
 * Mod Name: Name of your mod
 * Map Filler Directory: The file you extracted the Map Filler tool to, should contain the CK3Tools.jar
