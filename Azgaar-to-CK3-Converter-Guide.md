@@ -2,7 +2,7 @@ _Note: This converter is still very early in development so do not proceed if yo
 # Prerequisites
 
 * [Crusader Kings III](https://www.paradoxinteractive.com/games/crusader-kings-iii/about)
-* [Java](https://www.java.com/en/download/manual.jsp) for [Map Filler tool](https://forum.paradoxplaza.com/forum/threads/tool-map-filler-for-ck3.1425283/)
+* [Java](https://www.java.com/en/download/manual.jsp) and [JDK](https://www.oracle.com/uk/java/technologies/downloads/#jdk19-windows) for [Map Filler tool](https://forum.paradoxplaza.com/forum/threads/tool-map-filler-for-ck3.1425283/)
 
 # **Step 1: Converting**
 
