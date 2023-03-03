@@ -31,6 +31,7 @@ When the program opens you need to input the following info
 * Mod Name: Name of your mod
 * Map Filler Directory: The file you extracted the Map Filler tool to, should contain the CK3Tools.jar
 * CK3 Directory:CK3 install directory is found by Steam>CK3>Properties>Local Files>Browse
+* Character Generation: Enter yes to generate characters, or no to not generate kingdom holding characters and play on a shattered world type map
 
 
 First start by selecting the scaling factor. This determines how large your world will be in CK3. Set this to whatever you like. Values between 30-100 are usually ideal depending on the map size and parameters.
