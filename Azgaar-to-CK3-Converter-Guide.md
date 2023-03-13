@@ -14,6 +14,9 @@ Firstly, go to https://azgaar.github.io/Fantasy-Map-Generator/ and pick a world 
 
 Also click "full" under Export to JSON. Now that you have these files, download the latest version of the converter on GitHub as a ZIP. https://github.com/niefia/AzgaarFMGtoCK3
 
+For the best finished result, it is recommended that you have the point number set to 100k. 
+![image](https://user-images.githubusercontent.com/16963894/224680353-86c64524-c7db-40c8-93e5-0d5d0cead8c0.png)
+
 ### CK3 Tools/Map Filler 
 
 Download the latest "CK3 Tools ZIP" from this website. https://forum.paradoxplaza.com/forum/threads/tool-map-filler-for-ck3.1425283/
