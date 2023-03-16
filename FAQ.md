@@ -10,7 +10,7 @@ Character in generated bookmarks will appear as template characters until the co
 ## One Character controls all world titles?
 This is caused by you not having JDK installed, please install JDK to run the Map Filler tool
 
-##Conversion is stuck on extracting JSON & Geojson to spreadsheet
+## Conversion is stuck on extracting JSON & Geojson to spreadsheet
 If you check your logs and find this error:
 An error occurred, please report the log.txt file if this error is unexpected: unsupported operand type(s) for +: 'NoneType' and 'str'
 It indicates that you are trying to convert a submap which is not supported due to the way data is deleted with submap generation
