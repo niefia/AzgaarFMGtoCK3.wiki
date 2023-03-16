@@ -10,6 +10,10 @@ Character in generated bookmarks will appear as template characters until the co
 ## One Character controls all world titles?
 This is caused by you not having JDK installed, please install JDK to run the Map Filler tool
 
+##Conversion is stuck on extracting JSON & Geojson to spreadsheet
+If you check your logs and find this error:
+An error occurred, please report the log.txt file if this error is unexpected: unsupported operand type(s) for +: 'NoneType' and 'str'
+It indicates that you are trying to convert a submap which is not supported due to the way data is deleted with submap generation
 
 ## Exception in thread "main" java.lang.UnsupportedClassVersionError: kld/ck3tools/mapfiller/ConvertXlsToProvinces has been compiled by a more recent version of the Java Runtime (class file version 55.0), this version of the Java Runtime only recognizes class file versions up to 52.0
 This is caused by you not having JDK installed, please install JDK to run the Map Filler tool
