@@ -18,6 +18,9 @@ This page is a reference to how elements in Azgar are translated into Ck3 when c
 
 
 * Tenets are assigned at random.
+* Icons are assigned at random.
+
+
 
 # Provinces
 Provinces from Azgaar convert directly into Counties in CK3
