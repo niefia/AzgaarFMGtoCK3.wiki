@@ -12,3 +12,11 @@ This page is a reference to how elements in Azgar are translated into Ck3 when c
 * Folk religions will become unreformed, Organized, Heresy and Cults type religions will be organized
 * Religion heritage is respected.
 * Tenets are assigned at random.
+
+# Provinces
+Provinces from Azgaar convert directly into Counties in CK3
+
+
+# Baronies
+Barony generation follows a system similar to this https://www.redblobgames.com/pathfinding/distance-to-any/#region-growth
+where each town is used as a seed point to begin barony generation, and the barony will expand to all the nearest cells with the province borders being respected.
