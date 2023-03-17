@@ -9,7 +9,7 @@ _Note: This converter is still very early in development so do not proceed if yo
  This guide will go over how to convert, run and package an Azgaar world to Crusader Kings III mod.
 
 ### Azgaar Map Generion
-Firstly, go to https://azgaar.github.io/Fantasy-Map-Generator/ and generate a world. For the best result after conversion, it is recommended that you have the point number set to 100k when generating the map to be used.
+Firstly, go to https://azgaar.github.io/Fantasy-Map-Generator/ and generate a world. For the best result after conversion, it is recommended that you have the point number set to 100k when generating the map to be used. **Please do not generate submaps, they are not yet supported**
 ![image](https://user-images.githubusercontent.com/16963894/224680353-86c64524-c7db-40c8-93e5-0d5d0cead8c0.png).
 
 [For an overview of the conversion rules, check out this page](https://github.com/niefia/AzgaarFMGtoCK3/wiki/Conversion-rules)
