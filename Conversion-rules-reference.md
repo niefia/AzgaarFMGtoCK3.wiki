@@ -6,6 +6,7 @@ This page is a reference to how elements in Azgar are translated into Ck3 when c
 * Provinces become duchies belonging de jure to the state they are part of.
 * Burgs not assigned to any state will cause bugs and should be avoided.
 * De Jure Empires are formed for the Kingdom tier titles, meaning that there are no multi-kingdom empire titles.
+* Everyone's title is feudal, the government type has no influence on the conversion (yet).
 
 #Religion
 * Folk religions will become unreformed, Organized, Heresy and Cults type religions will be organized
