@@ -1,6 +1,6 @@
 This page is a reference to how elements in Azgar are translated into Ck3 when converting. Because we are still in early development, this page might not always be up to date. Please let us know if you spot any mistakes or you feel it lacks information.
 
-#Geography
+# Geography
 * Provinces that have no burgs will become wastelands. 
 ![image](https://user-images.githubusercontent.com/16963894/225850925-f376fd65-83bb-416d-ae95-fac21f013a6c.png)
 * Provinces become duchies belonging de jure to the state they are part of.
@@ -8,7 +8,7 @@ This page is a reference to how elements in Azgar are translated into Ck3 when c
 * De Jure Empires are formed for the Kingdom tier titles, meaning that there are no multi-kingdom empire titles.
 * Everyone's title is feudal, the government type has no influence on the conversion (yet).
 
-#Religion
+# Religion
 * Folk religions will become unreformed, Organized, Heresy and Cults type religions will be organized
 * Religion heritage is respected.
 * Tenets are assigned at random.
