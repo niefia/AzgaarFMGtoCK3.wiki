@@ -46,7 +46,7 @@ You can now run the converter. When the program opens you need to input the foll
 * Character Generation: Enter yes to generate characters, this will generate kingdom-tier characters, or no, and play on a shattered world-type map.
 
 
-If the conversion is fairly fast at this time, so if it hangs (takes more than 15 minutes to run) something went wrong. Please consult the [FAQ](https://github.com/niefia/AzgaarFMGtoCK3/wiki/FAQ)
+The conversion is fairly fast at this time, so if it hangs (takes more than 15 minutes to run) something went wrong. Please consult the [FAQ](https://github.com/niefia/AzgaarFMGtoCK3/wiki/FAQ) and the log.txt in the folder where you placed the converter.
 
 
 Once the generator is complete your map now exists as a heightmap and a province map in the **map_data** folder, biomes in the **gfx/map/terrain folder**, Religions in **common/religion** folder.
