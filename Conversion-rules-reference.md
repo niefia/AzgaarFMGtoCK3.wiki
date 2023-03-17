@@ -20,3 +20,5 @@ Provinces from Azgaar convert directly into Counties in CK3
 # Baronies
 Barony generation follows a system similar to this https://www.redblobgames.com/pathfinding/distance-to-any/#region-growth
 where each town's cell is used as a seed point to begin barony generation from, and the barony will expand to any cell within the same province that's distance is closest to that towns.
+
+The reason cells aren't used directly for Baronies is that this produces too many baronies per province.
