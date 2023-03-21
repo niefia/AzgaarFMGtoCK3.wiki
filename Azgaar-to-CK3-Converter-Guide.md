@@ -13,7 +13,7 @@ Firstly, go to https://azgaar.github.io/Fantasy-Map-Generator/ and generate a wo
 
 ![image](https://user-images.githubusercontent.com/16963894/224680353-86c64524-c7db-40c8-93e5-0d5d0cead8c0.png).
 
-[For an overview of the conversion rules, check out this page](https://github.com/niefia/AzgaarFMGtoCK3/wiki/Conversion-rules)
+[For an overview of the conversion rules, check out this page](https://github.com/niefia/AzgaarFMGtoCK3/wiki/Conversion-rules-reference)
 
 
 ### Azgaar Map Export
