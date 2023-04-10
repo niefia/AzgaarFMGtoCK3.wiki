@@ -4,7 +4,7 @@ This page is a reference to how elements in Azgar are translated into Ck3 when c
 * Provinces that have no burgs will become wastelands. 
 ![image](https://user-images.githubusercontent.com/16963894/225850925-f376fd65-83bb-416d-ae95-fac21f013a6c.png)
 * Provinces become counties and duchies belonging de jure to the state they are part of.
-* States become both Kingdoms and Empires currently
+* States become both Kingdoms and Empires currently. States with a suzerain will become kingdoms in the empire of the suzerain
 * Burgs not assigned to any state will cause bugs and should be avoided.
 * Everyone's title is feudal, the government type has no influence on the conversion (yet).
 
