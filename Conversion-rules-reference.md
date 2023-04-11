@@ -35,6 +35,9 @@ This page is organized by output in CK3 and how it is generated
 * Burgs not assigned to any state will cause bugs and should be avoided.
 * Everyone's title is feudal, the government type has no influence on the conversion (yet).
 
+# Government
+* Currently, every title is generated as being feudal
+
 # Religion
 * Folk religions will become unreformed, 
 * Organized, Heresy and Cults type religions will be organized.
