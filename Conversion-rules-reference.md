@@ -2,7 +2,7 @@ This page is a reference to how elements in Azgar are translated into Ck3 when c
 
 This page is organized by output in CK3 and how it is generated
 # Titles
-* Azgaar does not have the same 5 levels of state hierarchy as CK3, so we have to make some assumptions to convert it. There is also no way to tele when is de facto and de jure.
+* Azgaar does not have the same 5 levels of state hierarchy as CK3, so we have to make some assumptions to convert it. There is also no way to tell when is de facto and de jure.
 ## Empires
 * Empires are generated from Azgaar states that have no suzerain.
 * States with a suzerain will become kingdoms in the empire of the suzerain
