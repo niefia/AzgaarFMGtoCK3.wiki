@@ -31,15 +31,14 @@ This page is organized by output in CK3 and how it is generated
 * Provinces that have no burgs will become wastelands, even if they are part of a state.
 ![Will become wasteland](https://user-images.githubusercontent.com/16963894/225850925-f376fd65-83bb-416d-ae95-fac21f013a6c.png)
 
-## Other
-* Burgs not assigned to any state will cause bugs and should be avoided.
-* Everyone's title is feudal, the government type has no influence on the conversion (yet).
-
-# Government
+## Government
 * Currently, every title is generated as being feudal
 
+## Other
+* Burgs not assigned to any state will cause bugs and should be avoided.
+
 # Religion
-* Folk religions will become unreformed, 
+* Folk religions will become unreformed religions, 
 * Organized, Heresy and Cults type religions will be organized.
 * Tenets are assigned at random.
 * Icons are assigned at random.
