@@ -6,7 +6,7 @@ This page is organized by output in CK3 and how it is generated
 ## Empires
 * Empires are generated from Azgaar states that have no suzerain.
 * States with a suzerain will become kingdoms in the empire of the suzerain
-* To set suzerain,status in Azgaar, go to "Tools" -> "Diplomacy".
+* To set suzerain status in Azgaar, go to "Tools" -> "Diplomacy".
 
 ## Kingdoms
 * Kingdoms are generated from states.
