@@ -72,7 +72,7 @@ Open CK3 in map editor mode with -mapeditor in [launch options](https://ck3.para
 ![repack](https://user-images.githubusercontent.com/99533148/221377695-2492c964-e1cf-441c-aeda-1fa1557144a6.png)
 
 ### Auto-nudging
-Note: Auto-nudging is a notoriously unreliable feature within the CK3 map editor, so issues are very likely with this step
+**Note: Auto-nudging is a notoriously unreliable feature within the CK3 map editor, so issues are likely with this step.**
 
 The Map editor mode also has an [auto nudge](https://ck3.paradoxwikis.com/Map_modding#Auto_nudge) tool which is used for generating map object data (Cities, Castles, Troops appearing on Map) the map object data when generated will be in the **Documents/Paradox Interactive/Crusader Kings 3/generated** folder and must be placed in **(MOD FOLDER)/gfx/map_object_data**
 This step can be skipped if you just want to test that everything is working as intended.
