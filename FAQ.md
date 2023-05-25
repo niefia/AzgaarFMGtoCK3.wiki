@@ -4,6 +4,9 @@
 ## What is the tcs.zip?
 Data file containing various files needed for the mod to function, this is exctracted to your mod subfolder when its created, and used in the creation of certain files, i.e the Paper Map
 
+## Why are there no 3d models of Towns/Cities/Armies
+To generate these you must do auto-nudge within the map editor, however this feature is unreliable so this is only recommended for people familiar with the CK3 Map editor already.
+
 ## Why do the Characters look weird in the bookmarks
 Character in generated bookmarks will appear as template characters until the command dump_bookmark_portraits is used while in game, and the game is reloaded this cannot be skipped unfortunately
 
