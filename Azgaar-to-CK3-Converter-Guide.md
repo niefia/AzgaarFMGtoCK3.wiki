@@ -30,7 +30,7 @@ Extract the downloaded CK3 Tools into any folder, and have this folder name read
 Also, make sure you have JDK installed - this is used by the Map filler tool and if it fails to run your world will be just one giant province ruled by a duke from the canaries. https://www.oracle.com/in/java/technologies/downloads/
 
 ### Program Setup
-Download the [latest version of the Converter](https://github.com/niefia/AzgaarFMGtoCK3/releases) into any directory, and run. Windows may come up with a warning since the .exe is not signed this can be ignored
+Download the [latest version of the Converter](https://github.com/niefia/AzgaarFMGtoCK3/releases) into any directory, extract it, and then run. Windows may come up with a warning since the .exe is not signed this can be ignored
 
 At this stage make sure your Azgaar Json, and Azgaar Cells Geojson are in the C:\Users\USERNAME\Documents\Paradox Interactive\Crusader Kings III\mod
 folder, with them being renamed to **input.json** and **input.geojson** respectively. 
